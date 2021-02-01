@@ -7,7 +7,8 @@ ease the KerberosSDR calibration process. The switches are available for purchas
 The software available on the
 [ant_switch_ctrl branch](https://github.com/ckoval7/kerberossdr/tree/ant_switch_ctrl)
 of my KerberosSDR fork provides an Auto Calibration feature to take advantage of the RF Switch hardware,
-and by default is tied to RPi header pins 16 and 18. At this time, only RF1 is used.
+and by default is tied to RPi header pins 16 and 18. At this time, only RF1 (Header pin 16) is used.
+I don't recommend leaving the control line for RF2 floating.
 
 ## Connecting the RF Switches
 
